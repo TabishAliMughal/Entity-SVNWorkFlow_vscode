@@ -8,5 +8,6 @@
 - **Siblings in Extensions:** none.
 - **Standards and templates:** `D:/persional/Entity/AI/Entity-MyStandard_ai` (My Standard; the legacy path `D:/persional/My Standard` still works through a junction).
 - **Test helper:** ClaudeTester at `E:/ClaudeTester` (`node E:\ClaudeTester\run.js` / `android.js`; read its CLAUDE.md first). Ecosystem copy: `AI/Entity-ClaudeTester_ai`.
+- **Docs:** `docs/` here is tracked by the Entity root repo (`D:/persional/Entity`, path `Extensions/Entity-SVNWorkFlow_vscode/docs/`), not by this repo: commit docs changes in the root repo. This repo ignores it through `.git/info/exclude` (written by `bootstrap.js`), not `.gitignore` (the root repo obeys nested .gitignore files too).
 - **Workflow:** supervisor + specialist agents. Read this repo's `TaskList.md` before any work, append new tasks first, and update docs/README after each task; ecosystem-wide tasks live in `D:/persional/Entity/TaskList.md`.
 <!-- entity-ecosystem:end -->
