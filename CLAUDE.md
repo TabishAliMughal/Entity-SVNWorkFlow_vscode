@@ -5,7 +5,7 @@
 
 - **Ecosystem root:** https://github.com/TabishAliMughal/Entity.git (checked out at `D:/persional/Entity`). On a new machine clone it, then run `node bootstrap.js --setup` (or `bootstrap.cmd` / `bootstrap.sh`) to clone every repo into the same folder tree; `ecosystem.json` is the map.
 - **This repo:** `Extensions/Entity-SVNWorkFlow_vscode` in the Entity tree, branch/category **Extensions**. Remote https://github.com/TabishAliMughal/Entity-SVNWorkFlow_vscode.git, default branch `main`. Entity-SVNWorkflow: SVN workflows in VS Code via TortoiseSVN's svn.exe (pane, compare/pull, blame, merge).
-- **Siblings in Extensions:** none.
+- **Siblings in Extensions:** `Extensions/Entity-Postman_vscode`.
 - **Standards and templates:** `D:/persional/Entity/AI/Entity-MyStandard_ai` (My Standard; the legacy path `D:/persional/My Standard` still works through a junction).
 - **Test helper:** ClaudeTester at `E:/ClaudeTester` (`node E:\ClaudeTester\run.js` / `android.js`; read its CLAUDE.md first). Ecosystem copy: `AI/Entity-ClaudeTester_ai`.
 - **Docs:** `docs/` here is tracked by the Entity root repo (`D:/persional/Entity`, path `Extensions/Entity-SVNWorkFlow_vscode/docs/`), not by this repo: commit docs changes in the root repo. This repo ignores it through `.git/info/exclude` (written by `bootstrap.js`), not `.gitignore` (the root repo obeys nested .gitignore files too).

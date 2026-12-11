@@ -2089,5 +2089,13 @@
   "dependencies": {
     "fast-xml-parser": "5.12.1",
     "monaco-editor": "0.57.0"
-  }
+  },
+  "keywords": [
+    "svn",
+    "subversion",
+    "tortoisesvn",
+    "blame",
+    "merge",
+    "diff"
+  ]
 }
