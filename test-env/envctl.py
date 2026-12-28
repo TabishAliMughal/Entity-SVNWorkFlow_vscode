@@ -35,7 +35,7 @@ PROTOS = ["svn", "http", "https"]
 RW_USER, RW_PASS = "tester", "tester-pass"
 RO_USER, RO_PASS = "reader", "reader-pass"
 
-HTTPD_URL = "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.71-261112-Win64-VS18.zip"
+HTTPD_URL = "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip"
 MODSVN_URL = "https://github.com/nono303/win-svn/releases/download/1.15.0/vs18-x64-avx2.zip"
 
 NO_WINDOW = 0x08000000 | 0x00000008 | 0x00000200  # CREATE_NO_WINDOW | DETACHED_PROCESS | NEW_PROCESS_GROUP
